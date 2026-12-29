@@ -1,29 +1,55 @@
-# Aditi Gupta
+# Hey, I'm Aditi Gupta 👋
 
-**Software Engineer II · Distributed systems, observability & cloud-native reliability**
+**Backend Engineering · Distributed Systems · Observability**
 
-I build and operate Go backend services at **JioHotstar (formerly Disney+ Hotstar)**, a streaming platform serving millions of concurrent viewers. My work spans discovery APIs, caching and pagination, production reliability, and distributed tracing.
+I build backend systems at **JioHotstar** and spend a good amount of time understanding what happens when distributed systems are pushed beyond their happy paths.
 
-Outside work, I contribute to open source and investigate how distributed systems behave under load, failures, and recovery.
+Particularly interested in performance, system reliability, and making complex infrastructure observable.
 
-### Open source & engineering research
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-59636E?style=flat)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-59636E?style=flat)
+![Valkey](https://img.shields.io/badge/Valkey-59636E?style=flat)
+![Prometheus](https://img.shields.io/badge/Prometheus-59636E?style=flat)
 
-- **Valkey** — Merged upstream fixes for [cluster failover during AOF migration tests](https://github.com/valkey-io/valkey/pull/6124) and [memory-intensive test reliability](https://github.com/valkey-io/valkey/pull/6133).
-- **BetterDB** — Joint evaluation with Shuva Jyoti Kar, resulting in maintainer-credited findings on [container memory risk](https://github.com/BetterDB-inc/monitor/issues/906), [replication event detection](https://github.com/BetterDB-inc/monitor/issues/907), and [OTLP metric semantics](https://github.com/BetterDB-inc/monitor/issues/911).
-- **[Valkey Resilience Lab](https://github.com/shuvajyotikar13/valkey-resilience-lab)** — Collaborative experiments on write-heavy clusters, replication recovery, and observability. [Submitted Podman and BetterDB integration](https://github.com/shuvajyotikar13/valkey-resilience-lab/pull/1).
+---
 
-### Selected conference talks
+### Currently hacking on
 
-| Event | Session |
-| --- | --- |
-| KubeCon North America 2024 | [Unlocking the Future of GPU Scheduling in Kubernetes with Reinforcement Learning](https://kccncna2024.sched.com/event/1i7oK) |
-| KubeCon North America 2025 | [No More GPU Cold Starts: Making Serverless ML Inference Truly Real-Time](https://kccncna2025.sched.com/speaker/hsr.aditigupta%40gmail.com) |
-| KubeCon India 2026 | [Who Watches the Watchers? From Closed Observability to Open Control at Scale](https://kccncind2026.sched.com/speaker/hsr.aditigupta%40gmail.com) |
-| ValkeyConf 2026 | [Beyond Throughput: Production Lessons from Running Write-Heavy Valkey Clusters](https://valkeyconf2026.sched.com/event/2V0tF) |
-| Observability Summit Europe 2026 | [Poisoning the Well: Security Lessons from Vulnerability Research in Telemetry Pipelines](https://events.linuxfoundation.org/observability-summit-europe/program/schedule/?id=1278565) |
+**[Valkey](https://github.com/valkey-io/valkey)**
 
-**Upcoming — [KubeCon Europe 2027, CNCF-hosted co-located events](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/):** three accepted sessions covering inference routing under stale signals, debugging routing-induced inference hotspots, and measuring observability overhead.
+Upstream contributions around cluster behaviour, replication and test reliability.  
+[My contributions](https://github.com/valkey-io/valkey/pulls?q=is%3Apr+author%3AAditi566)
 
-**Core tools:** Go, Python, Kubernetes, AWS, Valkey/Redis, Kafka, OpenTelemetry, Prometheus, Grafana.
+**[BetterDB](https://github.com/BetterDB-inc/monitor)**
+
+Collaborative engineering research into monitoring accuracy and operational reliability, with findings credited by project maintainers.
+
+---
+
+### Around the world, talking tech 🌍
+
+My work has led to multiple speaking selections at CNCF and Linux Foundation conferences across North America, Europe and Asia.
+
+- **KubeCon + CloudNativeCon** — Selected to speak at **KubeCon North America, Europe & India** on GPU scheduling, real-time inference, Kubernetes reliability and observability.
+- **Prague · Europe 2026** — [Observability Summit](https://events.linuxfoundation.org/observability-summit-europe/program/schedule/?id=1278565) · [ValkeyConf](https://valkeyconf2026.sched.com/event/2V0tF). Telemetry pipeline security and reliability of write-heavy Valkey clusters.
+- **ONE Summit · Tokyo 2026** — [Two selected sessions](https://onesummit2026.sched.com/speaker/shuvajyotikar) on telemetry-driven autonomous systems and temporal state.
+- **[Open Source Summit India 2026](https://ossindia2026.sched.com/speaker/hsr.aditigupta%40gmail.com)** — Cloud-native application engineering, APIs and scalability.
+
+[Full speaking portfolio ↗](https://sessionize.com/aditi-gupta)
+
+> **Next stop**
+>
+> ### KubeCon + CloudNativeCon Europe
+>
+> **Barcelona · March 2027**
+>
+> Presenting work on inference reliability, routing with **llm-d & vLLM**, and GPU observability at **[Observability Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/?id=1366371)** and **[Cloud Native AI + Inference Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/?id=1366258)**.
+>
+> *Inference routing · Performance engineering · Observability overhead*
+>
+> [View conference schedule](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/?id=1366287)
+
+---
 
 [LinkedIn](https://www.linkedin.com/in/aditigupta566) · [Speaker profile](https://sessionize.com/aditi-gupta)
