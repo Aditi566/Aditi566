@@ -5,7 +5,7 @@
   <img alt="Go" src="https://img.shields.io/badge/Go-007D9C?style=for-the-badge&amp;logo=go&amp;logoColor=white" />
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" />
   <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&amp;logo=opentelemetry&amp;logoColor=white" />
-  <img alt="Valkey" src="https://img.shields.io/badge/Valkey-4456A6?style=for-the-badge" />
+  <img alt="Valkey" src="https://img.shields.io/badge/Valkey-123678?style=for-the-badge" />
   <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&amp;logo=prometheus&amp;logoColor=white" />
 </p>
 
@@ -23,12 +23,12 @@ Particularly interested in performance, system reliability, and making complex i
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/valkey-io/valkey">Valkey</a></h3>
+      <h3><img src="https://avatars.githubusercontent.com/u/164458127?v=4&amp;s=64" width="28" height="28" alt="Valkey logo" align="absmiddle" /> <a href="https://github.com/valkey-io/valkey">Valkey</a></h3>
       <p>Upstream contributions around cluster behaviour, replication and test reliability.</p>
       <a href="https://github.com/valkey-io/valkey/pulls?q=is%3Apr+author%3AAditi566"><strong>My contributions ↗</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔭 <a href="https://github.com/BetterDB-inc/monitor">BetterDB</a></h3>
+      <h3><img src="https://avatars.githubusercontent.com/u/254871314?v=4&amp;s=64" width="28" height="28" alt="BetterDB logo" align="absmiddle" /> <a href="https://github.com/BetterDB-inc/monitor">BetterDB</a></h3>
       <p>Collaborative engineering research into monitoring accuracy and operational reliability, with findings credited by project maintainers.</p>
     </td>
   </tr>
