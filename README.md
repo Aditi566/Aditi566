@@ -34,21 +34,15 @@ Particularly interested in performance, system reliability, and making complex i
   </tr>
 </table>
 
-## 🌍 Around the world, talking tech
+## 🌍 Around the world, 🎙️ talking tech
 
-My work has led to multiple speaking selections at CNCF and Linux Foundation conferences across North America, Europe and Asia.
+Multi-edition **KubeCon + CloudNativeCon** speaker across **North America, Europe and India**, with additional international speaking engagements at Observability Summit, ValkeyConf and ONE Summit Japan.
 
-🎙️ **KubeCon + CloudNativeCon**  
-Selected to speak at **KubeCon North America, Europe & India** on GPU scheduling, real-time inference, Kubernetes reliability and observability.
+- **Distributed Systems & Reliability** — Kubernetes failure diagnosis, production resilience and recovery of write-heavy Valkey clusters. · KubeCon Europe · [ValkeyConf](https://valkeyconf2026.sched.com/event/2V0tF)
+- **Observability & Telemetry Infrastructure** — Telemetry pipeline security, observability at scale and telemetry-driven autonomous systems. · [KubeCon India](https://youtu.be/nYxLSHljwxQ?si=hMP4RAmn0ZazUyXE)· [Observability Summit Europe](https://events.linuxfoundation.org/observability-summit-europe/program/schedule/?id=1278565) · [ONE Summit Japan](https://onesummit2026.sched.com/event/2Z3iQ)
+- **AI & Inference Infrastructure** — GPU scheduling, resource efficiency and low-latency serverless inference. · KubeCon North America 2024 & 2025
+- **Backend & Cloud-Native Engineering** — Scalable APIs, application architecture, CI/CD and temporal state management. · [Open Source Summit India](https://ossindia2026.sched.com/speaker/hsr.aditigupta%40gmail.com) · [ONE Summit Japan](https://onesummit2026.sched.com/event/2Z3iN)
 
-🇨🇿 **Prague · Europe 2026**  
-[Observability Summit](https://events.linuxfoundation.org/observability-summit-europe/program/schedule/?id=1278565) · [ValkeyConf](https://valkeyconf2026.sched.com/event/2V0tF). Telemetry pipeline security and reliability of write-heavy Valkey clusters.
-
-🇯🇵 **ONE Summit · Tokyo 2026**  
-Two selected sessions on [telemetry-driven autonomous systems](https://onesummit2026.sched.com/event/2Z3iQ) and [temporal state](https://onesummit2026.sched.com/event/2Z3iN).
-
-🇮🇳 **[Open Source Summit India 2026](https://ossindia2026.sched.com/speaker/hsr.aditigupta%40gmail.com)**  
-Cloud-native application engineering, APIs and scalability.
 
 [Full speaking portfolio ↗](https://sessionize.com/aditi-gupta)
 
