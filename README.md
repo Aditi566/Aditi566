@@ -60,7 +60,7 @@ Cloud-native application engineering, APIs and scalability.
       <p>📍 <strong>Barcelona · March 2027</strong></p>
       <p>Presenting work on inference reliability, routing with <strong>llm-d &amp; vLLM</strong>, and GPU observability at <strong><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/?id=1366371">Observability Day</a></strong> and <strong><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/?id=1366258">Cloud Native AI + Inference Day</a></strong>.</p>
       <p><code>Inference routing</code> <code>Performance engineering</code> <code>Observability overhead</code></p>
-      <a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule/?id=1366287"><strong>View conference schedule ↗</strong></a>
+      <a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cncf-hosted-co-located-schedule><strong>View conference schedule ↗</strong></a>
     </td>
   </tr>
 </table>
